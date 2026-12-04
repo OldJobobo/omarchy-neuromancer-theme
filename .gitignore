@@ -1,0 +1,7 @@
+# Local source archive, Chromoth project bundles, and scratch tooling
+.work/
+frameshot.toml
+.DS_Store
+*.bak
+*.swp
+__pycache__/

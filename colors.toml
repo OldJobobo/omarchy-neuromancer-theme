@@ -1,0 +1,66 @@
+# Neuromancer — Cold Bio-Mechanical Noir (OldJobobo)
+# Surgical teal, warm ivory, blue steel, and restrained flesh-toned signal colors.
+# Canonical Omarchy 4.5+ semantic palette; mirrored in neuromancer-base24.yaml.
+mode = "dark"
+
+accent = "#8fb2c8"
+active_border_color = "#8fb2c8"
+cursor = "#fbfbfb"
+
+selection = "#375c59"
+selection_foreground = "#fbfbfb"
+selection_background = "#375c59"
+
+muted = "#9aafa9"
+
+# Native Hyprland window borders (rendered by Omarchy's hyprland.lua.tpl)
+hyprland_active_border = "rgb(8fb2c8) rgb(bee0d6) rgb(b79bb4) 35deg"
+hyprland_inactive_border = "#375c59"
+
+# Surgical teal surface ramp
+background = "#053632"
+dark_background = "#032824"
+darker_background = "#011b18"
+lighter_background = "#0f4642"
+
+# Warm ivory foreground ramp
+foreground = "#fee9e3"
+dark_foreground = "#a6bab4"
+light_foreground = "#fff0eb"
+bright_foreground = "#fbfbfb"
+
+# Bio-mechanical semantic accents (base08-base0F)
+red = "#d89a99"
+orange = "#d8897f"
+yellow = "#c5b77c"
+green = "#86b8a8"
+cyan = "#9bc8c4"
+blue = "#8fb2c8"
+magenta = "#b79bb4"
+brown = "#7d5b4f"
+
+# Bright ANSI companions (base12-base17)
+bright_red = "#f0b1ae"
+bright_yellow = "#dccd91"
+bright_green = "#a0cfbf"
+bright_cyan = "#bee0d6"
+bright_blue = "#b4cfdf"
+bright_magenta = "#d8b9d5"
+
+# Explicit ANSI compatibility mirrors
+color0 = "#053632"
+color1 = "#d89a99"
+color2 = "#86b8a8"
+color3 = "#c5b77c"
+color4 = "#8fb2c8"
+color5 = "#b79bb4"
+color6 = "#9bc8c4"
+color7 = "#fee9e3"
+color8 = "#9aafa9"
+color9 = "#f0b1ae"
+color10 = "#a0cfbf"
+color11 = "#dccd91"
+color12 = "#b4cfdf"
+color13 = "#d8b9d5"
+color14 = "#bee0d6"
+color15 = "#fbfbfb"

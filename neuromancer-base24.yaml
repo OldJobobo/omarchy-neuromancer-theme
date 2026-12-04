@@ -1,0 +1,36 @@
+system: "base24"
+name: "Neuromancer"
+slug: "neuromancer"
+author: "OldJobobo"
+variant: "dark"
+
+palette:
+  # --- chiba clinic & surgical teal ramp ---
+  base00: "#053632" # Chiba Bay Teal  - default background
+  base01: "#0F4642" # Clinic Tile     - lighter background
+  base02: "#375C59" # Surgical Steel  - selection background
+  base03: "#9AAFA9" # Sprawl Haze     - comments / muted text
+  base04: "#A6BAB4" # Cryo Fog        - dark foreground
+  base05: "#FEE9E3" # Warm Ivory      - default foreground
+  base06: "#FFF0EB" # Derm Patch      - light foreground
+  base07: "#FBFBFB" # Phosphor White  - brightest foreground
+
+  # --- bio-mechanical matrix accents ---
+  base08: "#D89A99" # Nerve Flesh     - red / error
+  base09: "#D8897F" # Copper Jack     - orange / warning
+  base0A: "#C5B77C" # Sodium Arcade   - yellow
+  base0B: "#86B8A8" # Deck Phosphor   - green
+  base0C: "#9BC8C4" # ICE Cyan        - cyan
+  base0D: "#8FB2C8" # Matrix Steel    - blue
+  base0E: "#B79BB4" # Simstim Lilac   - purple
+  base0F: "#7D5B4F" # Chatsubo Rust   - brown / special
+
+  # --- base24 extension ---
+  base10: "#032824" # Coffin Shadow   - darker background
+  base11: "#011B18" # Night City Void - darkest background
+  base12: "#F0B1AE" # Flash Bio-Red   - bright red
+  base13: "#DCCD91" # Burned Gold     - bright orange / yellow
+  base14: "#A0CFBF" # Live Signal     - bright green
+  base15: "#BEE0D6" # Glare Ice       - bright cyan
+  base16: "#B4CFDF" # Straylight Blue - bright blue
+  base17: "#D8B9D5" # Wintermute Glow - bright purple
